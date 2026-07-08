@@ -1,0 +1,8 @@
+{
+  "name": "Cửa Hàng Trực Tuyến",
+  "description": "Website bán hàng với chức năng giỏ hàng, sản phẩm nổi bật, và thông tin chính sách rõ ràng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
